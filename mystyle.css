@@ -1,28 +1,31 @@
-*{
-font-size:30px;
-text-align:center;
-font-family:Cambria;
+* {
+  font-size: 30px;
+  text-align: center;
+  font-family: Cambria, serif;
 }
+
 body {
-background-color:azure;}
+  background-color: azure;
+  margin: 0;
+}
 
 .nav {
-
+  background-color: black;
+  padding: 15px 0;
 }
 
-background-color:black;
-
 .nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 5%;
+}
 
-color:white;
-text-decoration:none;
-margin: 5%;
-
+.nav a:hover {
+  text-decoration: underline;
 }
 
 table {
-
-width:80%;
-margin:auto;
-
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
 }
